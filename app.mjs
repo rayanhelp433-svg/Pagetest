@@ -26,7 +26,7 @@ function initialiseMenu() {
     if (!navigation.contains(event.target) && !menuButton.contains(event.target)) setMenuOpen(false);
   });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 980) setMenuOpen(false);
+    if (window.innerWidth > 1020) setMenuOpen(false);
   }, { passive: true });
 }
 
@@ -38,7 +38,7 @@ function initialiseTheme() {
 
   function applyTheme(theme) {
     root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#11130f' : '#f4f6f8');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#11182a' : '#f5f2eb');
     if (themeButton) {
       themeButton.setAttribute('aria-label', theme === 'dark' ? 'Activer le thème clair' : 'Activer le thème sombre');
     }
@@ -76,7 +76,7 @@ function initialiseSectionTracking() {
   sections.forEach((section) => observer.observe(section));
 }
 
-const workCards = [...document.querySelectorAll('.work-card')];
+const workCards = [...document.querySelectorAll('.project-card')];
 const filterButtons = [...document.querySelectorAll('.filter-button')];
 const workCount = document.querySelector('.project-count');
 const emptyState = document.querySelector('#work-empty');
@@ -106,6 +106,19 @@ function initialiseWorkFilters() {
   filterWork('all');
 }
 
+function initialiseImageFallbacks() {
+  document.querySelectorAll('img[data-fallback]').forEach((image) => {
+    const fallback = image.dataset.fallback;
+    const showFallback = () => {
+      if (!fallback || image.dataset.usingFallback === 'true') return;
+      image.dataset.usingFallback = 'true';
+      image.src = fallback;
+    };
+    image.addEventListener('error', showFallback);
+    if (image.complete && image.naturalWidth === 0) showFallback();
+  });
+}
+
 function initialiseFooterYear() {
   const currentYear = document.querySelector('#current-year');
   if (currentYear) currentYear.textContent = String(new Date().getFullYear());
@@ -113,14 +126,14 @@ function initialiseFooterYear() {
 
 function initialiseRevealAnimations() {
   const revealTargets = [
-    ...document.querySelectorAll('.section-heading'),
-    ...document.querySelectorAll('.profile-feature'),
-    ...document.querySelectorAll('.principle'),
-    ...document.querySelectorAll('.pathway-card'),
-    ...document.querySelectorAll('.experience-row'),
-    ...document.querySelectorAll('.work-card'),
-    ...document.querySelectorAll('.toolkit-card'),
-    ...document.querySelectorAll('.contact-layout > *')
+    ...document.querySelectorAll('.section-head'),
+    ...document.querySelectorAll('.profile-card'),
+    ...document.querySelectorAll('.principle-row'),
+    ...document.querySelectorAll('.domain-card'),
+    ...document.querySelectorAll('.experience-banner'),
+    ...document.querySelectorAll('.project-card'),
+    ...document.querySelectorAll('.kit-list article'),
+    ...document.querySelectorAll('.contact-inner > *')
   ];
   revealTargets.forEach((element, index) => {
     element.dataset.reveal = '';
@@ -164,6 +177,7 @@ initialiseMenu();
 initialiseTheme();
 initialiseSectionTracking();
 initialiseWorkFilters();
+initialiseImageFallbacks();
 initialiseFooterYear();
 initialiseRevealAnimations();
 initialiseReadingProgress();
