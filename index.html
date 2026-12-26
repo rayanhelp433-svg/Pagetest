@@ -8,6 +8,17 @@
   <meta property="og:title" content="Rayan Zizoua — Carnet numérique">
   <meta property="og:description" content="Des idées, du concret et beaucoup de choses à apprendre. Portfolio CIEL de Rayan Zizoua.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rayanhelp433-svg.github.io/Pagetest/">
+  <meta name="twitter:card" content="summary">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('rayan-theme');
+      const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : systemTheme;
+    } catch {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Rayan Zizoua — Carnet numérique</title>
   <link rel="stylesheet" href="style.css">

@@ -32,7 +32,12 @@ function initialiseMenu() {
 
 function initialiseTheme() {
   const root = document.documentElement;
-  const storedTheme = localStorage.getItem('rayan-theme');
+  let storedTheme = null;
+  try {
+    storedTheme = localStorage.getItem('rayan-theme');
+  } catch {
+    // The theme still works when storage is unavailable.
+  }
   const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   const initialTheme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : preferredTheme;
 
@@ -48,7 +53,11 @@ function initialiseTheme() {
   themeButton?.addEventListener('click', () => {
     const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme);
-    localStorage.setItem('rayan-theme', nextTheme);
+    try {
+      localStorage.setItem('rayan-theme', nextTheme);
+    } catch {
+      // Persisting the preference is optional.
+    }
   });
 }
 
@@ -104,19 +113,6 @@ function initialiseWorkFilters() {
     });
   });
   filterWork('all');
-}
-
-function initialiseImageFallbacks() {
-  document.querySelectorAll('img[data-fallback]').forEach((image) => {
-    const fallback = image.dataset.fallback;
-    const showFallback = () => {
-      if (!fallback || image.dataset.usingFallback === 'true') return;
-      image.dataset.usingFallback = 'true';
-      image.src = fallback;
-    };
-    image.addEventListener('error', showFallback);
-    if (image.complete && image.naturalWidth === 0) showFallback();
-  });
 }
 
 function initialiseFooterYear() {
@@ -199,7 +195,6 @@ initialiseMenu();
 initialiseTheme();
 initialiseSectionTracking();
 initialiseWorkFilters();
-initialiseImageFallbacks();
 initialiseFooterYear();
 initialiseRevealAnimations();
 initialiseReadingProgress();

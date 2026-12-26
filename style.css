@@ -452,6 +452,11 @@ h1, h2, h3, strong, b { font-family: "Avenir Next", "Segoe UI", Arial, sans-seri
   .contact-footer span:nth-child(2) { margin-left: 0; }
   .top-link { font-size: 8px; }
 }
+@media (max-width: 360px) {
+  .hero h1 { font-size: 46px; letter-spacing: -.075em; }
+  .hero-description { font-size: 12px; }
+  .hero-index { flex-wrap: wrap; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

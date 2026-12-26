@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "check": "node --check app.mjs && node --check subnet.mjs"
+    "check": "node --check app.mjs && node --check subnet.mjs",
+    "validate": "npm run check && npm test"
   }
 }
