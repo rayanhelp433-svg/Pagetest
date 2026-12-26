@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none">
+  <defs><linearGradient id="b" x1="60" y1="25" x2="850" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#374333"/><stop offset="1" stop-color="#121713"/></linearGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#D7FF70" stroke-opacity=".08"/></pattern></defs>
+  <path fill="url(#b)" d="M0 0h900v700H0z"/><path fill="url(#g)" d="M0 0h900v700H0z"/>
+  <path d="M85 124h732v430H85z" fill="#151B17" stroke="#D7FF70" stroke-opacity=".25" stroke-width="3"/>
+  <g fill="#202A22" stroke="#82975D" stroke-width="2"><rect x="120" y="158" width="184" height="350" rx="12"/><rect x="358" y="158" width="184" height="350" rx="12"/><rect x="596" y="158" width="184" height="350" rx="12"/></g>
+  <g fill="#121712" stroke="#59684A" stroke-width="2">
+    <rect x="138" y="180" width="148" height="70" rx="6"/><rect x="138" y="267" width="148" height="70" rx="6"/><rect x="138" y="354" width="148" height="70" rx="6"/><rect x="138" y="441" width="148" height="48" rx="6"/>
+    <rect x="376" y="180" width="148" height="70" rx="6"/><rect x="376" y="267" width="148" height="70" rx="6"/><rect x="376" y="354" width="148" height="70" rx="6"/><rect x="376" y="441" width="148" height="48" rx="6"/>
+    <rect x="614" y="180" width="148" height="70" rx="6"/><rect x="614" y="267" width="148" height="70" rx="6"/><rect x="614" y="354" width="148" height="70" rx="6"/><rect x="614" y="441" width="148" height="48" rx="6"/>
+  </g>
+  <g fill="#D7FF70"><circle cx="157" cy="215" r="5"/><circle cx="395" cy="215" r="5"/><circle cx="633" cy="215" r="5"/><circle cx="157" cy="302" r="5"/><circle cx="395" cy="302" r="5"/><circle cx="633" cy="302" r="5"/><circle cx="157" cy="389" r="5"/><circle cx="395" cy="389" r="5"/><circle cx="633" cy="389" r="5"/></g>
+  <g stroke="#59684A" stroke-width="3" stroke-linecap="round"><path d="M176 215h94M414 215h94M652 215h94M176 302h94M414 302h94M652 302h94M176 389h94M414 389h94M652 389h94"/></g>
+  <path d="M450 554v54m-168 0h336" stroke="#D7FF70" stroke-opacity=".45" stroke-width="3"/><circle cx="450" cy="609" r="8" fill="#D7FF70"/>
+  <text x="62" y="656" fill="#D7FF70" font-family="monospace" font-size="16" letter-spacing="4">LOCAL NETWORK / RACK 01</text>
+</svg>

@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="fr" data-theme="light">
+<html lang="fr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f6f8">
+  <meta name="theme-color" content="#11130f">
   <meta name="description" content="Portfolio de Rayan Zizoua, élève en filière CIEL : réseaux, systèmes, cybersécurité et informatique.">
   <meta property="og:title" content="Rayan Zizoua — Réseaux & systèmes">
-  <meta property="og:description" content="Portfolio technique, projets et outils d'apprentissage.">
+  <meta property="og:description" content="Réseaux, systèmes et projets — le portfolio de Rayan Zizoua.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Rayan Zizoua — Réseaux, systèmes & cybersécurité</title>
@@ -27,10 +27,10 @@
         <span></span><span></span>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
-        <a href="#profil">Profil</a>
-        <a href="#parcours">Parcours</a>
-        <a href="#travaux">Travaux</a>
-        <a href="#atelier">Outils</a>
+        <a href="#profil">À propos</a>
+        <a href="#parcours">Domaines</a>
+        <a href="#travaux">Projets</a>
+        <a href="#atelier">Stack</a>
       </nav>
       <div class="header-actions">
         <button class="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Changer de thème">
@@ -44,52 +44,23 @@
   <main id="main">
     <section class="hero page-width" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="status-pill"><span></span> Disponible pour échanger</div>
-        <p class="hero-kicker">Élève en baccalauréat CIEL</p>
-        <h1 id="hero-title">Je comprends<br>pour mieux <em>construire.</em></h1>
-        <p class="hero-lede">Réseaux, systèmes et cybersécurité. Je transforme les concepts étudiés en projets, tests et expérimentations documentés.</p>
+        <div class="status-pill"><span></span> Étudiant · Curieux · En construction</div>
+        <p class="hero-kicker">PORTFOLIO — 2026</p>
+        <h1 id="hero-title">Le numérique,<br>les mains <em>dedans.</em></h1>
+        <p class="hero-lede">Moi, c’est Rayan. Je découvre les réseaux, les systèmes et la cybersécurité en construisant, en testant et en comprenant comment tout ça tient ensemble.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#travaux">Découvrir mes travaux <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="#profil">À propos <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#travaux">Voir les projets <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="#profil">Faire connaissance <span aria-hidden="true">↗</span></a>
         </div>
+        <p class="hero-note"><span>CIEL</span> Cybersécurité · Informatique · Réseaux · Électronique</p>
       </div>
 
-      <div class="hero-panel" aria-label="Aperçu des domaines techniques">
-        <div class="panel-topbar">
-          <span class="panel-title"><i></i> Profil technique</span>
-          <span class="panel-status">Actif</span>
-        </div>
-        <div class="network-map">
-          <span class="map-grid" aria-hidden="true"></span>
-          <div class="node node-user">
-            <span class="node-icon">RZ</span>
-            <div><strong>Rayan</strong><small>Étudiant CIEL</small></div>
-          </div>
-          <div class="node node-network">
-            <span class="node-icon">⌁</span>
-            <div><strong>Réseaux</strong><small>VLAN · IP · VoIP</small></div>
-          </div>
-          <div class="node node-system">
-            <span class="node-icon">⌘</span>
-            <div><strong>Systèmes</strong><small>Windows · Linux</small></div>
-          </div>
-          <div class="node node-security">
-            <span class="node-icon">◉</span>
-            <div><strong>Sécurité</strong><small>Risques · réflexes</small></div>
-          </div>
-          <svg class="map-lines" viewBox="0 0 560 420" role="img" aria-label="Schéma reliant les domaines techniques">
-            <path d="M280 210C205 210 174 135 145 112"/>
-            <path d="M280 210C355 210 386 135 415 112"/>
-            <path d="M280 210C205 210 174 285 145 308"/>
-            <path d="M280 210C355 210 386 285 415 308"/>
-            <circle cx="280" cy="210" r="4"/>
-          </svg>
-        </div>
-        <div class="panel-footer">
-          <span><b>01</b> Formation</span>
-          <span><b>05</b> Travaux</span>
-          <span><b>01</b> Outil local</span>
-        </div>
+      <div class="hero-visual">
+        <img src="assets/circuit-board.svg" alt="Illustration de carte électronique, composants et pistes de circuit" fetchpriority="high">
+        <div class="hero-visual-shade"></div>
+        <span class="image-coordinate">48°48' N — 2°26' E</span>
+        <div class="hero-sticker"><span>EN<br>MODE</span><strong>BUILD<br><em>→ LEARN</em></strong></div>
+        <div class="hero-caption"><span>01 / 04</span><span>Comprendre le système. Puis le faire fonctionner.</span></div>
       </div>
     </section>
 
@@ -218,8 +189,8 @@
         <div class="work-grid" id="work-grid">
           <article class="work-card" data-category="reseau">
             <div class="work-visual visual-network">
+              <img src="assets/servers.svg" alt="Illustration d'une baie de serveurs dans une salle réseau" loading="lazy">
               <span class="visual-label">RÉSEAU / 01</span>
-              <div class="switch-art"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
               <span class="visual-index">01</span>
             </div>
             <div class="work-content">
@@ -235,8 +206,8 @@
 
           <article class="work-card" data-category="reseau">
             <div class="work-visual visual-phone">
+              <img src="assets/network.svg" alt="Illustration d'équipements reliés dans un réseau local" loading="lazy">
               <span class="visual-label">RÉSEAU / 02</span>
-              <div class="phone-art"><span>IP</span><i></i><i></i><i></i></div>
               <span class="visual-index">02</span>
             </div>
             <div class="work-content">
@@ -252,8 +223,8 @@
 
           <article class="work-card" data-category="systeme">
             <div class="work-visual visual-vm">
+              <img src="assets/virtual-machines.svg" alt="Illustration de machines virtuelles isolées" loading="lazy">
               <span class="visual-label">SYSTÈMES / 01</span>
-              <div class="vm-art"><span>VM 01</span><i></i><i></i><i></i></div>
               <span class="visual-index">03</span>
             </div>
             <div class="work-content">
@@ -269,8 +240,8 @@
 
           <article class="work-card" data-category="systeme">
             <div class="work-visual visual-desktop">
+              <img src="assets/workstation.svg" alt="Illustration d'un poste de travail informatique" loading="lazy">
               <span class="visual-label">SYSTÈMES / 02</span>
-              <div class="desktop-art"><span>POSTE DE TRAVAIL</span><i></i><i></i></div>
               <span class="visual-index">04</span>
             </div>
             <div class="work-content">
@@ -286,8 +257,8 @@
 
           <article class="work-card" data-category="web">
             <div class="work-visual visual-code">
+              <img src="assets/code-editor.svg" alt="Illustration d'un éditeur de code web" loading="lazy">
               <span class="visual-label">WEB / 01</span>
-              <div class="code-art"><span>01</span><code>&lt;main&gt;</code><span>02</span><code>&nbsp; &lt;h1&gt;Bonjour&lt;/h1&gt;</code><span>03</span><code>&lt;/main&gt;</code></div>
               <span class="visual-index">05</span>
             </div>
             <div class="work-content">
@@ -309,43 +280,34 @@
       <div class="page-width">
         <div class="section-heading split-heading lab-heading">
           <div>
-            <p class="eyebrow"><span>04</span> Atelier réseau</p>
-            <h2 id="lab-title">Calculateur<br><em>IPv4.</em></h2>
+            <p class="eyebrow"><span>04</span> Dans mon sac</p>
+            <h2 id="lab-title">Les outils<br><em>du moment.</em></h2>
           </div>
-          <p class="heading-copy">Un outil local pour visualiser rapidement un réseau, son masque et sa plage d’adresses utilisables.</p>
+          <p class="heading-copy">Des environnements et des notions que je manipule en cours ou en atelier. J’apprends en faisant, un sujet à la fois.</p>
         </div>
 
-        <div class="calculator">
-          <form id="subnet-form" novalidate>
-            <div class="form-heading"><span>Nouvelle requête</span><small>Calcul local</small></div>
-            <div class="field">
-              <label for="ipv4-address">Adresse IPv4</label>
-              <input id="ipv4-address" name="address" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="192.168.10.25" value="192.168.10.25" aria-describedby="address-hint address-error">
-              <small id="address-hint">Exemple privé pour laboratoire</small>
-              <small id="address-error" class="field-error" aria-live="polite"></small>
-            </div>
-            <div class="field">
-              <label for="cidr-prefix">Préfixe CIDR</label>
-              <div class="prefix-control"><span>/</span><input id="cidr-prefix" name="prefix" type="number" min="0" max="32" step="1" value="24" inputmode="numeric" aria-describedby="prefix-hint prefix-error"></div>
-              <small id="prefix-hint">Valeur comprise entre 0 et 32</small>
-              <small id="prefix-error" class="field-error" aria-live="polite"></small>
-            </div>
-            <button class="button button-primary calculate-button" type="submit">Calculer le réseau <span aria-hidden="true">↗</span></button>
-            <p class="privacy-note"><span aria-hidden="true">◎</span> Aucune donnée n’est envoyée ni enregistrée.</p>
-          </form>
-
-          <div class="calculator-results" id="calculator-results" aria-live="polite" aria-atomic="true">
-            <div class="results-heading"><span>Résultat</span><span><i></i> Calcul local</span></div>
-            <div class="result-grid">
-              <div class="result-item"><span>Adresse réseau</span><strong id="result-network">—</strong></div>
-              <div class="result-item"><span>Masque</span><strong id="result-mask">—</strong></div>
-              <div class="result-item"><span>Diffusion</span><strong id="result-broadcast">—</strong></div>
-              <div class="result-item"><span>Hôtes utilisables</span><strong id="result-hosts">—</strong></div>
-              <div class="result-item"><span>Première adresse</span><strong id="result-first">—</strong></div>
-              <div class="result-item"><span>Dernière adresse</span><strong id="result-last">—</strong></div>
-            </div>
-            <p class="result-explanation" id="result-explanation">Les informations apparaîtront ici après le calcul.</p>
-          </div>
+        <div class="toolkit-grid">
+          <article class="toolkit-card toolkit-feature">
+            <span class="toolkit-index">01 — ENVIRONNEMENTS</span>
+            <div class="toolkit-symbol" aria-hidden="true">⌘</div>
+            <h3>Windows <span>/</span> Linux</h3>
+            <p>Installer, configurer, comprendre ce qui tourne sous le capot.</p>
+            <div class="toolkit-tags"><span>Postes</span><span>Systèmes</span><span>Virtualisation</span></div>
+          </article>
+          <article class="toolkit-card toolkit-network">
+            <span class="toolkit-index">02 — CONNECTER</span>
+            <div class="toolkit-symbol" aria-hidden="true">⌁</div>
+            <h3>Réseaux</h3>
+            <p>Faire circuler l’information et dépanner avec méthode.</p>
+            <div class="toolkit-tags"><span>Adressage</span><span>Switch</span><span>VoIP</span></div>
+          </article>
+          <article class="toolkit-card toolkit-web">
+            <span class="toolkit-index">03 — CRÉER</span>
+            <div class="toolkit-symbol" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Le web</h3>
+            <p>Des pages accessibles, lisibles et pensées pour tous les écrans.</p>
+            <div class="toolkit-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
         </div>
       </div>
     </section>

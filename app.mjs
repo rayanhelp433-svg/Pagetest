@@ -1,8 +1,4 @@
-import { calculateSubnet } from './subnet.mjs';
-
 document.documentElement.classList.add('js-ready');
-
-const numberFormatter = new Intl.NumberFormat('fr-FR');
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#primary-nav');
@@ -42,7 +38,7 @@ function initialiseTheme() {
 
   function applyTheme(theme) {
     root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0b1018' : '#f4f6f8');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#11130f' : '#f4f6f8');
     if (themeButton) {
       themeButton.setAttribute('aria-label', theme === 'dark' ? 'Activer le thème clair' : 'Activer le thème sombre');
     }
@@ -110,86 +106,6 @@ function initialiseWorkFilters() {
   filterWork('all');
 }
 
-const subnetForm = document.querySelector('#subnet-form');
-const addressInput = document.querySelector('#ipv4-address');
-const prefixInput = document.querySelector('#cidr-prefix');
-
-function setFieldError(input, message) {
-  if (!input) return;
-  const errorId = input.id === 'ipv4-address' ? 'address-error' : 'prefix-error';
-  const errorElement = document.getElementById(errorId);
-  input.setAttribute('aria-invalid', String(Boolean(message)));
-  if (errorElement) errorElement.textContent = message;
-}
-
-function clearFieldErrors() {
-  setFieldError(addressInput, '');
-  setFieldError(prefixInput, '');
-}
-
-function writeResult(fieldName, value) {
-  const target = document.querySelector(`#result-${fieldName}`);
-  if (target) target.textContent = value;
-}
-
-function updateSubnetResult(result) {
-  writeResult('network', `${result.network}/${result.prefix}`);
-  writeResult('mask', result.mask);
-  writeResult('broadcast', result.broadcast);
-  writeResult('hosts', numberFormatter.format(BigInt(result.usableHostCount)));
-  writeResult('first', result.firstHost);
-  writeResult('last', result.lastHost);
-
-  const explanation = document.querySelector('#result-explanation');
-  if (!explanation) return;
-  const addressKind = result.isRfc1918
-    ? 'L’adresse appartient à une plage privée RFC 1918.'
-    : 'L’adresse ne fait pas partie des plages privées RFC 1918.';
-  const hostKind = result.prefix === 31
-    ? 'Préfixe /31 : les deux adresses peuvent être utilisées pour une liaison point à point.'
-    : result.prefix === 32
-      ? 'Préfixe /32 : une seule adresse est représentée.'
-      : `${numberFormatter.format(BigInt(result.addressCount))} adresses au total dans ce sous-réseau.`;
-  explanation.textContent = `${addressKind} ${hostKind}`;
-}
-
-function initialiseSubnetCalculator() {
-  if (!subnetForm || !addressInput || !prefixInput) return;
-  subnetForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-    clearFieldErrors();
-    const address = addressInput.value.trim();
-    const prefixText = prefixInput.value.trim();
-    const prefix = Number(prefixText);
-    let hasError = false;
-
-    if (!address) {
-      setFieldError(addressInput, 'Saisis une adresse IPv4.');
-      hasError = true;
-    }
-    if (!prefixText || !Number.isInteger(prefix) || prefix < 0 || prefix > 32) {
-      setFieldError(prefixInput, 'Choisis un préfixe entier entre 0 et 32.');
-      hasError = true;
-    }
-    if (hasError) {
-      (address ? prefixInput : addressInput).focus();
-      return;
-    }
-
-    try {
-      updateSubnetResult(calculateSubnet(address, prefix));
-    } catch (error) {
-      if (error instanceof RangeError || error instanceof TypeError) {
-        setFieldError(addressInput, error.message);
-        addressInput.focus();
-        return;
-      }
-      throw error;
-    }
-  });
-  subnetForm.requestSubmit();
-}
-
 function initialiseFooterYear() {
   const currentYear = document.querySelector('#current-year');
   if (currentYear) currentYear.textContent = String(new Date().getFullYear());
@@ -203,7 +119,7 @@ function initialiseRevealAnimations() {
     ...document.querySelectorAll('.pathway-card'),
     ...document.querySelectorAll('.experience-row'),
     ...document.querySelectorAll('.work-card'),
-    ...document.querySelectorAll('.calculator'),
+    ...document.querySelectorAll('.toolkit-card'),
     ...document.querySelectorAll('.contact-layout > *')
   ];
   revealTargets.forEach((element, index) => {
@@ -248,7 +164,6 @@ initialiseMenu();
 initialiseTheme();
 initialiseSectionTracking();
 initialiseWorkFilters();
-initialiseSubnetCalculator();
 initialiseFooterYear();
 initialiseRevealAnimations();
 initialiseReadingProgress();

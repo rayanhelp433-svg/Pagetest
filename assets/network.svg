@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none">
+  <defs><linearGradient id="b" x1="70" y1="35" x2="790" y2="670" gradientUnits="userSpaceOnUse"><stop stop-color="#3C3827"/><stop offset="1" stop-color="#171813"/></linearGradient><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#D7FF70" stroke-opacity=".08"/></pattern></defs>
+  <path fill="url(#b)" d="M0 0h900v700H0z"/><path fill="url(#g)" d="M0 0h900v700H0z"/>
+  <g stroke="#D7FF70" stroke-width="4" stroke-opacity=".62"><path d="M450 336 210 187m240 149 240-149M450 336 210 493m240-157 240 157M210 187v306m480-306v306"/></g>
+  <g fill="#D7FF70"><circle cx="450" cy="336" r="10"/><circle cx="210" cy="187" r="8"/><circle cx="690" cy="187" r="8"/><circle cx="210" cy="493" r="8"/><circle cx="690" cy="493" r="8"/></g>
+  <g fill="#1B2219" stroke="#D7FF70" stroke-width="3">
+    <rect x="350" y="276" width="200" height="120" rx="18"/>
+    <rect x="126" y="118" width="168" height="124" rx="15"/>
+    <rect x="606" y="118" width="168" height="124" rx="15"/>
+    <rect x="126" y="431" width="168" height="124" rx="15"/>
+    <rect x="606" y="431" width="168" height="124" rx="15"/>
+  </g>
+  <g fill="#D7FF70" fill-opacity=".17"><rect x="370" y="297" width="160" height="78" rx="10"/><rect x="143" y="136" width="134" height="72" rx="8"/><rect x="623" y="136" width="134" height="72" rx="8"/><rect x="143" y="449" width="134" height="72" rx="8"/><rect x="623" y="449" width="134" height="72" rx="8"/></g>
+  <g fill="#D7FF70" font-family="monospace" text-anchor="middle"><text x="450" y="326" font-size="18">SWITCH</text><text x="450" y="358" font-size="12">192.168.10.0</text><text x="210" y="179" font-size="17">PC 01</text><text x="690" y="179" font-size="17">PC 02</text><text x="210" y="492" font-size="17">VOIP</text><text x="690" y="492" font-size="17">SERVER</text></g>
+  <text x="62" y="656" fill="#D7FF70" font-family="monospace" font-size="16" letter-spacing="4">NETWORK / CONNECTED</text>
+</svg>
