@@ -1,5 +1,7 @@
 import { calculateSubnet } from './subnet.mjs';
 
+document.documentElement.classList.add('js-ready');
+
 const selectors = {
   menuButton: '.menu-toggle',
   navigation: '#primary-nav',
@@ -272,8 +274,112 @@ function initialiseFooterYear() {
   }
 }
 
+function initialiseRevealAnimations() {
+  const revealTargets = [
+    ...document.querySelectorAll('.section-index'),
+    ...document.querySelectorAll('.section-heading'),
+    ...document.querySelectorAll('.profile-text'),
+    ...document.querySelectorAll('.principle'),
+    ...document.querySelectorAll('.pathway-item'),
+    ...document.querySelectorAll('.work-card'),
+    ...document.querySelectorAll('.lab-intro-copy'),
+    ...document.querySelectorAll('.calculator'),
+    ...document.querySelectorAll('.values-list > div'),
+    ...document.querySelectorAll('.contact-layout > *')
+  ];
+
+  revealTargets.forEach((element, index) => {
+    element.dataset.reveal = '';
+    element.style.setProperty('--reveal-delay', `${(index % 4) * 70}ms`);
+  });
+
+  if (!('IntersectionObserver' in window)) {
+    revealTargets.forEach((element) => element.classList.add('is-visible'));
+    return;
+  }
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    rootMargin: '0px 0px -10% 0px',
+    threshold: 0.12
+  });
+
+  revealTargets.forEach((element) => revealObserver.observe(element));
+}
+
+function initialiseReadingProgress() {
+  const progress = document.querySelector('.page-progress span');
+  if (!progress) {
+    return;
+  }
+
+  let framePending = false;
+  const updateProgress = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = scrollable > 0 ? Math.min(window.scrollY / scrollable, 1) : 0;
+    progress.style.transform = `scaleX(${ratio})`;
+    framePending = false;
+  };
+
+  window.addEventListener('scroll', () => {
+    if (!framePending) {
+      framePending = true;
+      window.requestAnimationFrame(updateProgress);
+    }
+  }, { passive: true });
+  updateProgress();
+}
+
+function initialiseCardMotion() {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    return;
+  }
+
+  const cards = document.querySelectorAll('.work-card, .principle, .pathway-item');
+  cards.forEach((card) => {
+    card.addEventListener('pointermove', (event) => {
+      const bounds = card.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+      card.style.transform = `perspective(900px) rotateX(${y * -3}deg) rotateY(${x * 3}deg) translateY(-4px)`;
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.transform = '';
+    });
+  });
+}
+
+function initialisePointerLight() {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    return;
+  }
+
+  const light = document.createElement('div');
+  light.className = 'pointer-light';
+  document.body.append(light);
+
+  window.addEventListener('pointermove', (event) => {
+    light.style.left = `${event.clientX}px`;
+    light.style.top = `${event.clientY}px`;
+    light.style.opacity = '1';
+  }, { passive: true });
+  document.addEventListener('mouseleave', () => {
+    light.style.opacity = '0';
+  });
+}
+
 initialiseMenu();
 initialiseSectionTracking();
 initialiseWorkFilters();
 initialiseSubnetCalculator();
 initialiseFooterYear();
+initialiseRevealAnimations();
+initialiseReadingProgress();
+initialiseCardMotion();
+initialisePointerLight();
