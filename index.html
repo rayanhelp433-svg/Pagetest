@@ -62,6 +62,82 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
+    .binary-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 10000;
+      width: 42px;
+      height: 42px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(103, 232, 249, 0.75);
+      border-radius: 50%;
+      color: var(--primary);
+      background: rgba(8, 17, 31, 0.72);
+      box-shadow: 0 0 24px rgba(103, 232, 249, 0.24);
+      font: 700 0.7rem 'Courier New', monospace;
+      pointer-events: none;
+      will-change: transform;
+      transition: width 0.2s ease, height 0.2s ease, background 0.2s ease;
+    }
+
+    .binary-cursor::before {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 1px dashed rgba(167, 139, 250, 0.7);
+      border-radius: inherit;
+    }
+
+    .binary-cursor.is-hovering {
+      width: 54px;
+      height: 54px;
+      background: rgba(103, 232, 249, 0.14);
+    }
+
+    .binary-trail {
+      position: fixed;
+      z-index: 9998;
+      color: var(--primary);
+      font: 700 0.8rem 'Courier New', monospace;
+      text-shadow: 0 0 12px rgba(103, 232, 249, 0.8);
+      pointer-events: none;
+      user-select: none;
+      animation: binary-drift 700ms ease-out forwards;
+    }
+
+    @keyframes binary-drift {
+      to {
+        opacity: 0;
+        transform: translate(var(--drift-x), var(--drift-y)) scale(0.65);
+      }
+    }
+
+    body.has-binary-cursor,
+    body.has-binary-cursor a,
+    body.has-binary-cursor button {
+      cursor: none;
+    }
+
+    body.has-binary-cursor .binary-cursor {
+      display: flex;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .binary-cursor,
+      .binary-trail {
+        display: none !important;
+      }
+
+      body.has-binary-cursor,
+      body.has-binary-cursor a,
+      body.has-binary-cursor button {
+        cursor: auto;
+      }
+    }
+
     /* Container & Layout */
     .container {
       width: 100%;
@@ -812,6 +888,8 @@
   </style>
 </head>
 <body>
+  <div class="binary-cursor" id="binary-cursor" aria-hidden="true">01</div>
+
   <!-- Lock Screen -->
   <div id="lock-screen" role="dialog" aria-modal="true" aria-labelledby="lock-title">
     <div class="lock-box">
@@ -1035,6 +1113,59 @@
 
     // Event Listeners
     elements.unlockForm.addEventListener('submit', handleUnlock);
+
+    // Decorative binary cursor for mouse and trackpad users.
+    const binaryCursor = document.getElementById('binary-cursor');
+    const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    if (finePointer.matches && !reducedMotion.matches) {
+      document.body.classList.add('has-binary-cursor');
+      let lastX = 0;
+      let lastY = 0;
+      let lastTrailAt = 0;
+      let cursorFrame = 0;
+
+      document.addEventListener('pointermove', (event) => {
+        const x = event.clientX;
+        const y = event.clientY;
+
+        if (cursorFrame) cancelAnimationFrame(cursorFrame);
+        cursorFrame = requestAnimationFrame(() => {
+          binaryCursor.style.transform = `translate3d(${x - 21}px, ${y - 21}px, 0)`;
+          cursorFrame = 0;
+        });
+
+        const now = performance.now();
+        const distance = Math.hypot(x - lastX, y - lastY);
+        if (distance > 18 && now - lastTrailAt > 35) {
+          const bit = document.createElement('span');
+          bit.className = 'binary-trail';
+          bit.textContent = Math.random() < 0.5 ? '0' : '1';
+          bit.style.left = `${x}px`;
+          bit.style.top = `${y}px`;
+          bit.style.setProperty('--drift-x', `${(lastX - x) * 0.35}px`);
+          bit.style.setProperty('--drift-y', `${-18 - Math.random() * 18}px`);
+          document.body.append(bit);
+          bit.addEventListener('animationend', () => bit.remove(), { once: true });
+          lastX = x;
+          lastY = y;
+          lastTrailAt = now;
+        }
+      }, { passive: true });
+
+      document.addEventListener('pointerover', (event) => {
+        binaryCursor.classList.toggle('is-hovering', Boolean(event.target.closest('a, button')));
+      });
+
+      document.addEventListener('pointerleave', () => {
+        binaryCursor.style.display = 'none';
+      });
+
+      document.addEventListener('pointerenter', () => {
+        binaryCursor.style.display = '';
+      });
+    }
 
     // Navigation smooth scroll and active state
     function setupNavigation() {
