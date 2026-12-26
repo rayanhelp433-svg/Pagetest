@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#dfff00"/>
+  <g opacity=".18" stroke="#191919" stroke-width="2">
+    <path d="M0 45h640M0 90h640M0 135h640M0 180h640M0 225h640M0 270h640M0 315h640"/>
+    <path d="M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360M560 0v360"/>
+  </g>
+  <g transform="translate(58 60)">
+    <path d="M42 55h438v170H42z" fill="#191919"/>
+    <path d="M58 71h406v138H58z" fill="#31312e"/>
+    <g fill="#f3f1ea" stroke="#191919" stroke-width="3">
+      <rect x="78" y="96" width="78" height="75" rx="4"/>
+      <rect x="174" y="96" width="78" height="75" rx="4"/>
+      <rect x="270" y="96" width="78" height="75" rx="4"/>
+      <rect x="366" y="96" width="78" height="75" rx="4"/>
+    </g>
+    <g fill="#191919">
+      <rect x="89" y="108" width="56" height="8"/><rect x="185" y="108" width="56" height="8"/>
+      <rect x="281" y="108" width="56" height="8"/><rect x="377" y="108" width="56" height="8"/>
+    </g>
+    <g fill="#ff5a36">
+      <circle cx="100" cy="151" r="7"/><circle cx="196" cy="151" r="7"/>
+      <circle cx="292" cy="151" r="7"/><circle cx="388" cy="151" r="7"/>
+    </g>
+  </g>
+  <path d="M18 320h604" stroke="#191919" stroke-width="4"/>
+  <text x="24" y="342" fill="#191919" font-family="monospace" font-size="13">VLAN 10 / VLAN 20 / GI0/1</text>
+</svg>

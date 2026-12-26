@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#d8d7ff"/>
+  <circle cx="530" cy="75" r="120" fill="#dfff00" opacity=".9"/>
+  <g opacity=".15" stroke="#191919" stroke-width="2">
+    <path d="M0 45h640M0 90h640M0 135h640M0 180h640M0 225h640M0 270h640M0 315h640"/>
+  </g>
+  <g transform="translate(72 38)">
+    <rect x="46" y="32" width="404" height="244" rx="12" fill="#191919"/>
+    <rect x="64" y="50" width="368" height="208" rx="5" fill="#fffef8"/>
+    <rect x="64" y="50" width="368" height="34" fill="#f0ede2" stroke="#191919" stroke-width="2"/>
+    <circle cx="82" cy="67" r="5" fill="#ff5a36"/><circle cx="98" cy="67" r="5" fill="#dfff00"/><circle cx="114" cy="67" r="5" fill="#d8d7ff"/>
+    <g fill="#191919" font-family="monospace" font-size="17">
+      <text x="86" y="112">$ systemctl status</text>
+      <text x="86" y="143">[ VM-LINUX ] active</text>
+      <text x="86" y="174">network: 192.168.56.10</text>
+      <text x="86" y="205">service: learning_lab</text>
+    </g>
+    <path d="M62 254h372l42 48H20z" fill="#191919"/>
+  </g>
+  <path d="M570 180v102M570 282l-64 36" fill="none" stroke="#191919" stroke-width="5"/>
+  <circle cx="570" cy="180" r="17" fill="#ff5a36" stroke="#191919" stroke-width="4"/>
+</svg>

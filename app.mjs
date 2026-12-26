@@ -76,3 +76,33 @@ subnetForm?.addEventListener('submit', (event) => {
 });
 
 renderSubnet();
+
+const revealTargets = [
+  ...document.querySelectorAll('.section-header'),
+  ...document.querySelectorAll('.statement'),
+  ...document.querySelectorAll('.method article'),
+  ...document.querySelectorAll('.skill-card'),
+  ...document.querySelectorAll('.experience'),
+  ...document.querySelectorAll('.project'),
+  ...document.querySelectorAll('.lab-head'),
+  ...document.querySelectorAll('.lab-grid'),
+  ...document.querySelectorAll('.contact-link')
+];
+
+revealTargets.forEach((element, index) => {
+  element.classList.add('reveal');
+  element.style.setProperty('--reveal-delay', `${(index % 4) * 70}ms`);
+});
+
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-revealed');
+      revealObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8%', threshold: 0.12 });
+  revealTargets.forEach((element) => revealObserver.observe(element));
+} else {
+  revealTargets.forEach((element) => element.classList.add('is-revealed'));
+}

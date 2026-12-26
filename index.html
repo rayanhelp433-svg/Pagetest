@@ -44,32 +44,7 @@
 
         <figure class="hero-figure" aria-label="Système CIEL représenté sous forme de schéma technique">
           <div class="figure-top"><span>RZ / SYSTEM MAP</span><span>INDEX 001</span></div>
-          <svg viewBox="0 0 620 720" role="img" aria-label="Schéma abstrait d’un ordinateur connecté à un réseau">
-            <defs>
-              <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-                <path d="M32 0H0V32" fill="none" stroke="#191919" stroke-opacity=".12"/>
-              </pattern>
-            </defs>
-            <rect width="620" height="720" fill="#d8d7ff"/>
-            <rect width="620" height="720" fill="url(#grid)"/>
-            <path d="M89 548H531M310 548V176" fill="none" stroke="#191919" stroke-width="3"/>
-            <circle cx="310" cy="176" r="92" fill="#dfff00" stroke="#191919" stroke-width="4"/>
-            <circle cx="310" cy="176" r="58" fill="#f3f1ea" stroke="#191919" stroke-width="3"/>
-            <path d="M310 118v116M252 176h116" stroke="#191919" stroke-width="3"/>
-            <circle cx="310" cy="176" r="12" fill="#ff5a36"/>
-            <rect x="128" y="285" width="364" height="210" rx="14" fill="#191919"/>
-            <rect x="151" y="308" width="318" height="164" rx="5" fill="#f3f1ea"/>
-            <path d="M180 342h92M180 369h190M180 396h128M180 423h217" stroke="#191919" stroke-width="10"/>
-            <circle cx="452" cy="438" r="8" fill="#dfff00"/>
-            <path d="M214 495h192l42 53H172z" fill="#191919"/>
-            <path d="M89 548h442" stroke="#191919" stroke-width="5"/>
-            <g fill="#ff5a36" stroke="#191919" stroke-width="3">
-              <circle cx="89" cy="548" r="22"/><circle cx="531" cy="548" r="22"/>
-            </g>
-            <text x="66" y="628" fill="#191919" font-family="monospace" font-size="16">CLIENT</text>
-            <text x="276" y="628" fill="#191919" font-family="monospace" font-size="16">SYSTÈME</text>
-            <text x="482" y="628" fill="#191919" font-family="monospace" font-size="16">RÉSEAU</text>
-          </svg>
+          <img src="assets/hero-system.svg" alt="Illustration isométrique d’un laboratoire réseau et système" fetchpriority="high">
           <figcaption><span>Laboratoire personnel</span><strong>Build / learn / rebuild</strong></figcaption>
         </figure>
       </div>
@@ -128,16 +103,19 @@
       <div class="project-list">
         <article class="project">
           <div class="project-index">01</div>
+          <div class="project-visual"><img src="assets/project-switch.svg" alt="" loading="lazy"></div>
           <div class="project-main"><p>RÉSEAUX / TP</p><h3>Configuration de switch</h3><span>Comprendre les ports, les VLAN et les erreurs de configuration.</span></div>
           <details><summary>Lire la note <span>+</span></summary><p>Un switch relie les équipements d’un réseau local. J’ai appris à vérifier chaque modification plutôt qu’à empiler les commandes.</p></details>
         </article>
         <article class="project">
           <div class="project-index">02</div>
+          <div class="project-visual"><img src="assets/project-vm.svg" alt="" loading="lazy"></div>
           <div class="project-main"><p>SYSTÈMES / PRATIQUE</p><h3>Machine virtuelle</h3><span>Créer un environnement séparé pour tester sans risque.</span></div>
           <details><summary>Lire la note <span>+</span></summary><p>La virtualisation permet d’isoler un système pour observer son fonctionnement, installer des outils et documenter ses essais.</p></details>
         </article>
         <article class="project">
           <div class="project-index">03</div>
+          <div class="project-visual"><img src="assets/project-web.svg" alt="" loading="lazy"></div>
           <div class="project-main"><p>WEB / APPRENTISSAGE</p><h3>Ce portfolio</h3><span>Structurer une interface responsive, claire et accessible.</span></div>
           <details><summary>Lire la note <span>+</span></summary><p>HTML sémantique, CSS organisé, JavaScript léger : l’objectif est une interface rapide qui fonctionne sans dépendance externe.</p></details>
         </article>

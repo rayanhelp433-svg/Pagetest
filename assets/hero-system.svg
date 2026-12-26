@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e5e4ff"/>
+      <stop offset="1" stop-color="#bcbaff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#191919" stroke-opacity=".12"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="14" dy="18" stdDeviation="0" flood-color="#191919" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="620" height="720" fill="url(#bg)"/>
+  <rect width="620" height="720" fill="url(#grid)"/>
+  <g opacity=".45" fill="none" stroke="#191919" stroke-width="2">
+    <circle cx="310" cy="335" r="206"/>
+    <circle cx="310" cy="335" r="155"/>
+    <path d="M104 335h412M310 129v412M164 189l292 292M456 189L164 481"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M115 458l178-102 218 126-178 103z" fill="#f4f2e8" stroke="#191919" stroke-width="4"/>
+    <path d="M115 458v70l216 124v-68z" fill="#d9d7ce" stroke="#191919" stroke-width="4"/>
+    <path d="M331 584l180-102v68L331 652z" fill="#b9b7aa" stroke="#191919" stroke-width="4"/>
+    <path d="M158 456l137-79 170 98-136 79z" fill="#191919" stroke="#191919" stroke-width="4"/>
+    <path d="M188 446l107-62 132 76-107 62z" fill="#dfff00"/>
+    <path d="M218 453l77-44 93 54-77 44z" fill="#191919"/>
+    <path d="M251 439l44-25 52 30-44 25z" fill="#fffef8"/>
+    <g fill="#ff5a36" stroke="#191919" stroke-width="3">
+      <circle cx="229" cy="430" r="7"/>
+      <circle cx="251" cy="443" r="7"/>
+      <circle cx="273" cy="456" r="7"/>
+    </g>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M79 294l92-53 96 56-92 53z" fill="#191919" stroke="#191919" stroke-width="4"/>
+    <path d="M79 294v100l96 55v-99z" fill="#303030" stroke="#191919" stroke-width="4"/>
+    <path d="M175 350l92-53v99l-92 53z" fill="#222" stroke="#191919" stroke-width="4"/>
+    <path d="M93 319l65-37 4 23-65 38zM93 359l65-38 4 23-65 38zM93 399l65-38 4 23-65 38z" fill="#dfff00"/>
+    <g fill="#ff5a36"><circle cx="150" cy="317" r="4"/><circle cx="150" cy="357" r="4"/><circle cx="150" cy="397" r="4"/></g>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="448" cy="257" rx="82" ry="46" fill="#191919"/>
+    <ellipse cx="448" cy="245" rx="82" ry="46" fill="#dfff00" stroke="#191919" stroke-width="4"/>
+    <ellipse cx="448" cy="245" rx="47" ry="27" fill="#fffef8" stroke="#191919" stroke-width="3"/>
+    <path d="M426 245h44M448 223v44" stroke="#191919" stroke-width="4"/>
+    <circle cx="448" cy="245" r="8" fill="#ff5a36"/>
+  </g>
+  <g fill="none" stroke="#191919" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M175 297l43-25 78-45"/>
+    <path d="M267 350l71-41 52-52"/>
+    <path d="M448 291v57l-71 41"/>
+  </g>
+  <g fill="#ff5a36" stroke="#191919" stroke-width="3">
+    <circle cx="218" cy="272" r="10"/><circle cx="267" cy="350" r="10"/><circle cx="448" cy="291" r="10"/>
+  </g>
+  <g font-family="monospace" font-size="11" fill="#191919">
+    <rect x="62" y="607" width="146" height="38" fill="#fffef8" stroke="#191919" stroke-width="3"/>
+    <text x="78" y="631">SW-CORE / 01</text>
+    <rect x="412" y="607" width="146" height="38" fill="#fffef8" stroke="#191919" stroke-width="3"/>
+    <text x="432" y="631">NODE / 192.168</text>
+  </g>
+  <g fill="#191919">
+    <circle cx="46" cy="45" r="4"/><circle cx="574" cy="45" r="4"/>
+  </g>
+</svg>
