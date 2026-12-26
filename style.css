@@ -251,7 +251,8 @@ img, svg { display: block; max-width: 100%; }
 .project-details p { margin: 10px 0 0; color: var(--muted); font-size: 10px; line-height: 1.65; }
 .empty-state { padding: 38px; border: 1px dashed var(--line-strong); border-radius: var(--radius-lg); color: var(--muted); text-align: center; }
 
-.kit-section { padding: 120px 0; background: var(--yellow); color: var(--ink); }
+.kit-section { padding: 120px 0; background: var(--yellow); color: #17213a; }
+.kit-section .section-head h2 { color: #17213a; }
 .kit-section .eyebrow { color: rgba(23,33,58,.68); }
 .kit-section .eyebrow > span { border-color: rgba(23,33,58,.35); color: var(--ink); }
 .kit-head { margin-bottom: 42px; }

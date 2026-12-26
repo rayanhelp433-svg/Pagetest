@@ -155,7 +155,7 @@ function initialiseRevealAnimations() {
 }
 
 function initialiseReadingProgress() {
-  const progress = document.querySelector('.page-progress span');
+  const progress = document.querySelector('.scroll-meter span');
   if (!progress) return;
   let framePending = false;
   const updateProgress = () => {
