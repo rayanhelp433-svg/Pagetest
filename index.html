@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9e7df">
-  <meta name="description" content="Portfolio de Rayan Zizoua, élève en filière CIEL. Réseaux, systèmes, cybersécurité et informatique.">
+  <meta name="theme-color" content="#f4f6f8">
+  <meta name="description" content="Portfolio de Rayan Zizoua, élève en filière CIEL : réseaux, systèmes, cybersécurité et informatique.">
   <meta property="og:title" content="Rayan Zizoua — Réseaux & systèmes">
-  <meta property="og:description" content="Carnet de projets, d'apprentissage et d'expérimentations en informatique.">
+  <meta property="og:description" content="Portfolio technique, projets et outils d'apprentissage.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Rayan Zizoua — Réseaux, systèmes & cybersécurité</title>
@@ -19,326 +19,327 @@
 
   <header class="masthead">
     <div class="masthead-inner page-width">
-      <a class="wordmark" href="#top" aria-label="Rayan Zizoua, accueil">
-        <span class="wordmark-symbol">RZ</span>
-        <span class="wordmark-label">Carnet technique <span>·</span> 2026</span>
+      <a class="brand" href="#top" aria-label="Rayan Zizoua, accueil">
+        <span class="brand-mark">RZ</span>
+        <span class="brand-name">Rayan Zizoua</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="menu-toggle-lines" aria-hidden="true"></span>
-        <span class="menu-toggle-label">Menu</span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
         <a href="#profil">Profil</a>
         <a href="#parcours">Parcours</a>
         <a href="#travaux">Travaux</a>
-        <a href="#atelier">Atelier réseau</a>
+        <a href="#atelier">Outils</a>
       </nav>
-      <a class="masthead-contact" href="#contact">Échanger <span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Changer de thème">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <a class="header-contact" href="#contact">Me contacter <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero page-width" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="kicker"><span class="kicker-rule"></span> Informatique · Réseaux · CIEL</p>
-        <p class="hero-index">DOSSIER PERSONNEL <span>RZ—01</span></p>
-        <h1 id="hero-title">Je préfère<br>comprendre<br><em>comment ça marche.</em></h1>
-        <p class="hero-lede">Moi, c’est Rayan. Je me forme aux systèmes et aux réseaux informatiques, avec un intérêt particulier pour la cybersécurité et le fonctionnement concret des infrastructures.</p>
+        <div class="status-pill"><span></span> Disponible pour échanger</div>
+        <p class="hero-kicker">Élève en baccalauréat CIEL</p>
+        <h1 id="hero-title">Je comprends<br>pour mieux <em>construire.</em></h1>
+        <p class="hero-lede">Réseaux, systèmes et cybersécurité. Je transforme les concepts étudiés en projets, tests et expérimentations documentés.</p>
         <div class="hero-actions">
-          <a class="action action-dark" href="#travaux">Voir ce que j’explore <span aria-hidden="true">↓</span></a>
-          <a class="action action-plain" href="#profil">Faire connaissance <span aria-hidden="true">↘</span></a>
+          <a class="button button-primary" href="#travaux">Découvrir mes travaux <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#profil">À propos <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="hero-caption"><span class="live-mark"></span> En formation — curieux, méthodique, en progression</p>
       </div>
 
-      <div class="hero-figure" aria-label="Schéma illustrant un poste de travail relié à un réseau">
-        <div class="figure-note note-a">FIG. 01<br>UN SYSTÈME<br>EN MOUVEMENT</div>
-        <svg class="network-sketch" viewBox="0 0 620 560" role="img" aria-labelledby="sketch-title sketch-desc">
-          <title id="sketch-title">Croquis d’un petit réseau informatique</title>
-          <desc id="sketch-desc">Un poste, un commutateur et un serveur reliés par des connexions, dessinés comme dans un carnet d’atelier.</desc>
-          <defs>
-            <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-              <path d="M22 0H0V22" fill="none" stroke="currentColor" stroke-opacity=".13" stroke-width="1"/>
-            </pattern>
-            <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-              <path d="M0 0L8 4L0 8" fill="none" stroke="#252820" stroke-width="1.2"/>
-            </marker>
-          </defs>
-          <rect x="22" y="18" width="576" height="520" fill="url(#grid)"/>
-          <path class="wire wire-one" d="M165 175C226 176 238 241 289 252" marker-end="url(#arrow)"/>
-          <path class="wire wire-two" d="M384 254C443 245 445 177 492 174" marker-end="url(#arrow)"/>
-          <path class="wire wire-three" d="M333 304C334 366 330 389 330 434" marker-end="url(#arrow)"/>
-          <g class="device device-workstation" transform="translate(73 105)">
-            <rect x="0" y="0" width="133" height="91" rx="3"/>
-            <rect class="screen" x="9" y="9" width="115" height="67"/>
-            <path d="M42 91v13m48-13v13M28 105h76"/>
-            <path class="screen-detail" d="M21 25h42m-42 12h74m-74 12h57"/>
-            <text x="0" y="135">POSTE</text>
-          </g>
-          <g class="device device-switch" transform="translate(269 215)">
-            <rect x="0" y="0" width="132" height="82" rx="3"/>
-            <path class="device-rule" d="M13 18h106"/>
-            <circle class="port" cx="25" cy="49" r="5"/>
-            <circle class="port" cx="47" cy="49" r="5"/>
-            <circle class="port active-port" cx="69" cy="49" r="5"/>
-            <circle class="port" cx="91" cy="49" r="5"/>
-            <circle class="port" cx="113" cy="49" r="5"/>
-            <text x="0" y="109">COMMUTATEUR</text>
-          </g>
-          <g class="device device-server" transform="translate(435 105)">
-            <rect x="0" y="0" width="118" height="116" rx="3"/>
-            <path class="device-rule" d="M12 17h94M12 49h94M12 81h94"/>
-            <circle class="led" cx="99" cy="33" r="3"/>
-            <circle class="led" cx="99" cy="65" r="3"/>
-            <circle class="led" cx="99" cy="97" r="3"/>
-            <text x="0" y="144">SERVICES</text>
-          </g>
-          <g class="device device-terminal" transform="translate(270 427)">
-            <rect x="0" y="0" width="125" height="61" rx="3"/>
-            <path d="M14 18l8 7-8 7m17 0h19"/>
-            <text x="0" y="89">OBSERVER · TESTER</text>
-          </g>
-          <text class="diagram-label" x="49" y="46">UN RÉSEAU, CE SONT DES LIENS</text>
-          <text class="diagram-small" x="456" y="501">ADRESSE / PROTOCOLE / USAGE</text>
-          <circle class="diagram-cross" cx="458" cy="303" r="8"/>
-          <path class="diagram-cross-line" d="M458 290v26m-13-13h26"/>
-        </svg>
-        <div class="figure-note note-b">OBSERVATION<br>→ HYPOTHÈSE<br>→ VÉRIFICATION</div>
-        <p class="figure-caption">Un schéma vaut mieux qu’une supposition.<br><span>Notes de terrain, réseau 001</span></p>
+      <div class="hero-panel" aria-label="Aperçu des domaines techniques">
+        <div class="panel-topbar">
+          <span class="panel-title"><i></i> Profil technique</span>
+          <span class="panel-status">Actif</span>
+        </div>
+        <div class="network-map">
+          <span class="map-grid" aria-hidden="true"></span>
+          <div class="node node-user">
+            <span class="node-icon">RZ</span>
+            <div><strong>Rayan</strong><small>Étudiant CIEL</small></div>
+          </div>
+          <div class="node node-network">
+            <span class="node-icon">⌁</span>
+            <div><strong>Réseaux</strong><small>VLAN · IP · VoIP</small></div>
+          </div>
+          <div class="node node-system">
+            <span class="node-icon">⌘</span>
+            <div><strong>Systèmes</strong><small>Windows · Linux</small></div>
+          </div>
+          <div class="node node-security">
+            <span class="node-icon">◉</span>
+            <div><strong>Sécurité</strong><small>Risques · réflexes</small></div>
+          </div>
+          <svg class="map-lines" viewBox="0 0 560 420" role="img" aria-label="Schéma reliant les domaines techniques">
+            <path d="M280 210C205 210 174 135 145 112"/>
+            <path d="M280 210C355 210 386 135 415 112"/>
+            <path d="M280 210C205 210 174 285 145 308"/>
+            <path d="M280 210C355 210 386 285 415 308"/>
+            <circle cx="280" cy="210" r="4"/>
+          </svg>
+        </div>
+        <div class="panel-footer">
+          <span><b>01</b> Formation</span>
+          <span><b>05</b> Travaux</span>
+          <span><b>01</b> Outil local</span>
+        </div>
       </div>
-      <span class="hero-side-label" aria-hidden="true">MAISONS-ALFORT · FRANCE</span>
     </section>
 
-    <div class="ticker" aria-label="Systèmes, réseaux, sécurité, dépannage">
-      <div class="ticker-track" aria-hidden="true">
-        <span>SYSTÈMES</span><i>✳</i><span>RÉSEAUX</span><i>✳</i><span>SÉCURITÉ</span><i>✳</i><span>DÉPANNAGE</span><i>✳</i>
-        <span>SYSTÈMES</span><i>✳</i><span>RÉSEAUX</span><i>✳</i><span>SÉCURITÉ</span><i>✳</i><span>DÉPANNAGE</span><i>✳</i>
+    <section class="trust-strip" aria-label="Domaines explorés">
+      <div class="page-width">
+        <span>Domaines explorés</span>
+        <div>
+          <strong>Réseaux</strong>
+          <strong>Systèmes</strong>
+          <strong>Cybersécurité</strong>
+          <strong>Électronique</strong>
+        </div>
       </div>
-    </div>
+    </section>
 
     <section class="section profile-section" id="profil" aria-labelledby="profile-title">
       <div class="page-width">
-        <div class="section-index"><span>01 / PROFIL</span><span>APPRENDRE EN FAISANT</span></div>
-        <div class="profile-layout">
-          <div class="section-heading">
-            <p class="eyebrow">Mon point de départ</p>
-            <h2 id="profile-title">La technique,<br>mais surtout<br><em>le pourquoi.</em></h2>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow"><span>01</span> Profil</p>
+            <h2 id="profile-title">Curieux par nature,<br><em>rigoureux par méthode.</em></h2>
           </div>
-          <div class="profile-text">
-            <p class="profile-lead">Ce qui m’intéresse en informatique, c’est le lien entre les machines, les personnes et les problèmes à résoudre.</p>
-            <p>Je suis en filière CIEL — Cybersécurité, Informatique et réseaux, Électronique. J’y découvre les systèmes, leur installation et leur mise en réseau, tout en construisant mes bases en programmation et en sécurité numérique.</p>
-            <p>Je ne prétends pas tout maîtriser : je préfère montrer ce que j’ai manipulé, expliquer ce que j’ai compris et garder une trace de ce que je dois encore apprendre.</p>
-            <a class="source-link" href="https://www.education.gouv.fr/bo/23/Hebdo20/MENE2303769A.htm" target="_blank" rel="noopener noreferrer">
-              Le référentiel officiel du bac professionnel CIEL <span aria-hidden="true">↗</span>
-            </a>
-          </div>
+          <p class="heading-copy">Ce qui m’intéresse en informatique, c’est le lien entre les machines, les personnes et les problèmes à résoudre.</p>
         </div>
 
-        <div class="principles" aria-label="Ma façon d'aborder un problème technique">
-          <article class="principle">
-            <span class="principle-id">A / 01</span>
-            <h3>Regarder avant d’agir</h3>
-            <p>Noter le contexte, les symptômes et les changements récents avant de toucher à la configuration.</p>
+        <div class="profile-grid">
+          <article class="profile-feature">
+            <div class="feature-icon" aria-hidden="true">⌁</div>
+            <p class="feature-label">Ma formation</p>
+            <h3>Filière CIEL</h3>
+            <p>Cybersécurité, Informatique et réseaux, Électronique : une formation qui relie les systèmes, les équipements communicants et leurs usages.</p>
+            <a class="text-link" href="https://www.education.gouv.fr/bo/23/Hebdo20/MENE2303769A.htm" target="_blank" rel="noopener noreferrer">Consulter le référentiel <span>↗</span></a>
           </article>
-          <article class="principle">
-            <span class="principle-id">A / 02</span>
-            <h3>Avancer par étapes</h3>
-            <p>Une hypothèse à la fois, un test à la fois. Garder une trace de ce qui a été essayé.</p>
-          </article>
-          <article class="principle">
-            <span class="principle-id">A / 03</span>
-            <h3>Penser aux personnes</h3>
-            <p>Un équipement utile est un équipement que l’on peut comprendre, maintenir et utiliser sereinement.</p>
-          </article>
+          <div class="principles">
+            <article class="principle">
+              <span>01</span>
+              <div><h3>Observer</h3><p>Identifier le contexte, les symptômes et les changements récents avant d’agir.</p></div>
+            </article>
+            <article class="principle">
+              <span>02</span>
+              <div><h3>Tester</h3><p>Avancer par étapes, avec une hypothèse claire et une vérification à chaque fois.</p></div>
+            </article>
+            <article class="principle">
+              <span>03</span>
+              <div><h3>Documenter</h3><p>Garder une trace compréhensible de ce qui a été compris, essayé et validé.</p></div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section experience-section" id="parcours" aria-labelledby="experience-title">
+    <section class="section pathway-section" id="parcours" aria-labelledby="pathway-title">
       <div class="page-width">
-        <div class="section-index"><span>02 / PARCOURS</span><span>FORMATION & EXPÉRIENCE</span></div>
-        <div class="experience-heading">
-          <div class="section-heading">
-            <p class="eyebrow">Ce que je construis</p>
-            <h2 id="experience-title">Des bases<br>qui se <em>connectent.</em></h2>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow"><span>02</span> Parcours</p>
+            <h2 id="pathway-title">Des bases qui<br><em>se connectent.</em></h2>
           </div>
-          <p>Le parcours CIEL relie plusieurs domaines : comprendre l’équipement, installer les systèmes, les connecter et adopter de bons réflexes de sécurité.</p>
+          <p class="heading-copy">Le parcours CIEL relie plusieurs domaines : comprendre l’équipement, installer les systèmes, les connecter et adopter de bons réflexes de sécurité.</p>
         </div>
-        <div class="pathway" aria-label="Domaines explorés en filière CIEL">
-          <article class="pathway-item">
+
+        <div class="pathway-grid">
+          <article class="pathway-card">
             <span class="pathway-number">01</span>
-            <span class="pathway-icon" aria-hidden="true">⌁</span>
+            <div class="pathway-icon">⌘</div>
             <h3>Informatique</h3>
-            <p>Installation de postes, découverte de Windows et Linux, premiers pas en HTML et CSS.</p>
-            <span class="pathway-stamp">EN PRATIQUE</span>
+            <p>Postes, Windows, Linux et premiers pas en développement web.</p>
+            <span class="pathway-tag">En pratique</span>
           </article>
-          <article class="pathway-item">
+          <article class="pathway-card">
             <span class="pathway-number">02</span>
-            <span class="pathway-icon" aria-hidden="true">⎓</span>
+            <div class="pathway-icon">⌁</div>
             <h3>Réseaux</h3>
-            <p>Configuration de switch, téléphonie IP et manipulation de machines virtuelles.</p>
-            <span class="pathway-stamp">TP / ATELIER</span>
+            <p>Configuration d’équipements, adressage, téléphonie IP et virtualisation.</p>
+            <span class="pathway-tag">TP & atelier</span>
           </article>
-          <article class="pathway-item">
+          <article class="pathway-card">
             <span class="pathway-number">03</span>
-            <span class="pathway-icon" aria-hidden="true">◉</span>
+            <div class="pathway-icon">◉</div>
             <h3>Cybersécurité</h3>
-            <p>Un intérêt de spécialisation : comprendre les risques et apprendre à protéger systèmes et usages.</p>
-            <span class="pathway-stamp">EN APPRENTISSAGE</span>
+            <p>Identifier les risques, comprendre les usages et protéger les systèmes.</p>
+            <span class="pathway-tag">En apprentissage</span>
           </article>
-          <article class="pathway-item">
+          <article class="pathway-card">
             <span class="pathway-number">04</span>
-            <span class="pathway-icon" aria-hidden="true">⌬</span>
+            <div class="pathway-icon">⌬</div>
             <h3>Électronique</h3>
-            <p>Un des domaines de la filière CIEL, en lien avec les équipements et les systèmes communicants.</p>
-            <span class="pathway-stamp">FILIÈRE CIEL</span>
+            <p>Découvrir les équipements et les systèmes électroniques communicants.</p>
+            <span class="pathway-tag">Filière CIEL</span>
           </article>
         </div>
-        <div class="experience-record">
-          <div class="record-date"><span>EXPÉRIENCE</span><b>01</b></div>
-          <div class="record-body">
-            <p class="record-type">EXPÉRIENCE</p>
-            <h3>Stage en informatique</h3>
+
+        <article class="experience-row">
+          <div class="experience-index"><span>Expérience</span><strong>01</strong></div>
+          <div class="experience-main">
+            <p>Stage en informatique</p>
+            <h3>Mairie de Maisons-Alfort</h3>
           </div>
-          <p class="record-note">Mairie de Maisons-Alfort</p>
-          <span class="record-mark" aria-hidden="true">↗</span>
-        </div>
+          <div class="experience-meta">
+            <span>Support</span>
+            <span>Environnement professionnel</span>
+          </div>
+          <span class="experience-arrow" aria-hidden="true">↗</span>
+        </article>
       </div>
     </section>
 
     <section class="section work-section" id="travaux" aria-labelledby="work-title">
       <div class="page-width">
-        <div class="section-index"><span>03 / TRAVAUX</span><span>TP, ESSAIS & APPRENTISSAGES</span></div>
-        <div class="work-heading">
-          <div class="section-heading">
-            <p class="eyebrow">Carnet d’atelier</p>
+        <div class="section-heading split-heading work-heading">
+          <div>
+            <p class="eyebrow"><span>03</span> Travaux</p>
             <h2 id="work-title">Du concret,<br><em>sans bluff.</em></h2>
           </div>
-          <p>Des sujets que j’ai déjà manipulés ou que je travaille dans ma formation. Les détails sont volontairement sobres : ce portfolio doit rester honnête.</p>
+          <p class="heading-copy">Des sujets manipulés ou étudiés en formation, présentés avec leurs objectifs et leurs limites.</p>
         </div>
+
         <div class="filter-bar" role="group" aria-label="Filtrer les travaux par domaine">
-          <span class="filter-label">FILTRER</span>
-          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tout voir</button>
-          <button class="filter-button" type="button" data-filter="reseau" aria-pressed="false">Réseaux</button>
-          <button class="filter-button" type="button" data-filter="systeme" aria-pressed="false">Systèmes</button>
-          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tout <span>05</span></button>
+          <button class="filter-button" type="button" data-filter="reseau" aria-pressed="false">Réseaux <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="systeme" aria-pressed="false">Systèmes <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web <span>01</span></button>
           <span class="project-count" aria-live="polite"></span>
         </div>
+
         <div class="work-grid" id="work-grid">
           <article class="work-card" data-category="reseau">
-            <div class="work-visual visual-switch" aria-hidden="true">
-              <span class="visual-code">RÉSEAU / 01</span>
-              <div class="switch-drawing"><div class="switch-top"><i></i><i></i><i></i></div><div class="switch-ports"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="switch-label">SWITCH · CONFIGURATION</div></div>
-              <span class="visual-corner">A</span>
+            <div class="work-visual visual-network">
+              <span class="visual-label">RÉSEAU / 01</span>
+              <div class="switch-art"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="visual-index">01</span>
             </div>
-            <div class="work-meta"><span>RÉSEAUX</span><span>01 — TP</span></div>
-            <h3>Configuration d’un switch</h3>
-            <p>Première prise en main de la configuration d’un commutateur et de son rôle dans un réseau local.</p>
-            <details class="work-details">
-              <summary>Ce que j’en retiens <span aria-hidden="true">+</span></summary>
-              <p>Un switch relie des équipements au sein d’un réseau local. La configuration doit être vérifiée avec méthode et documentée pour rester compréhensible.</p>
-            </details>
+            <div class="work-content">
+              <div class="work-meta"><span>Réseaux</span><span>TP</span></div>
+              <h3>Configuration d’un switch</h3>
+              <p>Première prise en main de la configuration d’un commutateur et de son rôle dans un réseau local.</p>
+              <details class="work-details">
+                <summary>Ce que j’en retiens <span aria-hidden="true">+</span></summary>
+                <p>Un switch relie des équipements au sein d’un réseau local. Sa configuration doit être vérifiée et documentée.</p>
+              </details>
+            </div>
           </article>
 
           <article class="work-card" data-category="reseau">
-            <div class="work-visual visual-phone" aria-hidden="true">
-              <span class="visual-code">RÉSEAU / 02</span>
-              <div class="phone-drawing"><div class="phone-screen"><span>IP</span><i></i><i></i><i></i><i></i></div><div class="phone-foot"></div><div class="phone-cable"></div></div>
-              <span class="visual-corner">B</span>
+            <div class="work-visual visual-phone">
+              <span class="visual-label">RÉSEAU / 02</span>
+              <div class="phone-art"><span>IP</span><i></i><i></i><i></i></div>
+              <span class="visual-index">02</span>
             </div>
-            <div class="work-meta"><span>RÉSEAUX</span><span>02 — TP</span></div>
-            <h3>Téléphonie IP</h3>
-            <p>Découverte de la téléphonie sur IP et du principe de communication via un réseau informatique.</p>
-            <details class="work-details">
-              <summary>Le sujet en bref <span aria-hidden="true">+</span></summary>
-              <p>La voix devient un flux de données qui circule sur le réseau. Cela relie les notions de postes, d’adressage, de services et de qualité de communication.</p>
-            </details>
+            <div class="work-content">
+              <div class="work-meta"><span>Réseaux</span><span>TP</span></div>
+              <h3>Téléphonie IP</h3>
+              <p>Découverte du principe de communication voix sur réseau informatique.</p>
+              <details class="work-details">
+                <summary>Le sujet en bref <span aria-hidden="true">+</span></summary>
+                <p>La voix devient un flux de données relié aux notions d’adressage, de services et de qualité de communication.</p>
+              </details>
+            </div>
           </article>
 
           <article class="work-card" data-category="systeme">
-            <div class="work-visual visual-virtual" aria-hidden="true">
-              <span class="visual-code">SYSTÈMES / 01</span>
-              <div class="vm-stack"><div class="vm-layer layer-back">ENVIRONNEMENT 03</div><div class="vm-layer layer-mid">ENVIRONNEMENT 02</div><div class="vm-layer layer-front"><span>VM</span><i>ENVIRONNEMENT 01</i></div></div>
-              <span class="visual-corner">C</span>
+            <div class="work-visual visual-vm">
+              <span class="visual-label">SYSTÈMES / 01</span>
+              <div class="vm-art"><span>VM 01</span><i></i><i></i><i></i></div>
+              <span class="visual-index">03</span>
             </div>
-            <div class="work-meta"><span>SYSTÈMES</span><span>03 — PRATIQUE</span></div>
-            <h3>Machines virtuelles</h3>
-            <p>Utilisation de machines virtuelles pour découvrir des systèmes et travailler dans des environnements séparés.</p>
-            <details class="work-details">
-              <summary>Pourquoi c’est utile <span aria-hidden="true">+</span></summary>
-              <p>La virtualisation aide à tester et observer un système sans modifier directement le poste principal. C’est un support d’apprentissage, pas une preuve d’expertise en administration.</p>
-            </details>
+            <div class="work-content">
+              <div class="work-meta"><span>Systèmes</span><span>Pratique</span></div>
+              <h3>Machines virtuelles</h3>
+              <p>Utilisation d’environnements séparés pour découvrir des systèmes sans modifier le poste principal.</p>
+              <details class="work-details">
+                <summary>Pourquoi c’est utile <span aria-hidden="true">+</span></summary>
+                <p>La virtualisation permet de tester, observer et documenter dans un cadre isolé. Elle reste un support d’apprentissage.</p>
+              </details>
+            </div>
           </article>
 
           <article class="work-card" data-category="systeme">
-            <div class="work-visual visual-workstation" aria-hidden="true">
-              <span class="visual-code">SYSTÈMES / 02</span>
-              <div class="desktop-drawing"><div class="desktop-screen"><span>POSTE DE TRAVAIL</span><i></i><i></i><i></i></div><div class="desktop-stand"></div><div class="desktop-base"></div><div class="desktop-note">INSTALLER<br>CONFIGURER<br>VÉRIFIER</div></div>
-              <span class="visual-corner">D</span>
+            <div class="work-visual visual-desktop">
+              <span class="visual-label">SYSTÈMES / 02</span>
+              <div class="desktop-art"><span>POSTE DE TRAVAIL</span><i></i><i></i></div>
+              <span class="visual-index">04</span>
             </div>
-            <div class="work-meta"><span>SYSTÈMES</span><span>04 — PRATIQUE</span></div>
-            <h3>Installation de postes</h3>
-            <p>Préparation et installation de postes informatiques, avec une découverte des environnements Windows et Linux.</p>
-            <details class="work-details">
-              <summary>Mon approche <span aria-hidden="true">+</span></summary>
-              <p>Je m’intéresse aux étapes de mise en service : comprendre le besoin, installer l’environnement, vérifier que le poste fonctionne et garder les opérations lisibles.</p>
-            </details>
+            <div class="work-content">
+              <div class="work-meta"><span>Systèmes</span><span>Pratique</span></div>
+              <h3>Installation de postes</h3>
+              <p>Préparation d’un poste Windows ou Linux et vérification des éléments essentiels.</p>
+              <details class="work-details">
+                <summary>Mon approche <span aria-hidden="true">+</span></summary>
+                <p>Comprendre le besoin, installer l’environnement, vérifier le fonctionnement et conserver des opérations lisibles.</p>
+              </details>
+            </div>
           </article>
 
           <article class="work-card" data-category="web">
-            <div class="work-visual visual-markup" aria-hidden="true">
-              <span class="visual-code">WEB / 01</span>
-              <div class="markup-sheet"><span class="markup-line"><b>01</b><i>&lt;main&gt;</i></span><span class="markup-line"><b>02</b><i>&nbsp;&nbsp;&lt;h1&gt;</i>Bonjour<i>&lt;/h1&gt;</i></span><span class="markup-line"><b>03</b><i>&nbsp;&nbsp;&lt;p&gt;</i>Mon premier site<i>&lt;/p&gt;</i></span><span class="markup-line"><b>04</b><i>&lt;/main&gt;</i></span><span class="markup-cursor"></span></div>
-              <span class="visual-corner">E</span>
+            <div class="work-visual visual-code">
+              <span class="visual-label">WEB / 01</span>
+              <div class="code-art"><span>01</span><code>&lt;main&gt;</code><span>02</span><code>&nbsp; &lt;h1&gt;Bonjour&lt;/h1&gt;</code><span>03</span><code>&lt;/main&gt;</code></div>
+              <span class="visual-index">05</span>
             </div>
-            <div class="work-meta"><span>WEB</span><span>05 — APPRENTISSAGE</span></div>
-            <h3>HTML & CSS</h3>
-            <p>Création de pages web et apprentissage des bases de la structure, du style et de l’adaptation mobile.</p>
-            <details class="work-details">
-              <summary>Ce que je travaille <span aria-hidden="true">+</span></summary>
-              <p>Écrire un HTML sémantique, organiser les styles, vérifier le rendu sur plusieurs tailles d’écran et améliorer l’accessibilité au clavier.</p>
-            </details>
+            <div class="work-content">
+              <div class="work-meta"><span>Web</span><span>Apprentissage</span></div>
+              <h3>HTML & CSS</h3>
+              <p>Création de pages structurées, accessibles et adaptées aux tailles d’écran.</p>
+              <details class="work-details">
+                <summary>Ce que je travaille <span aria-hidden="true">+</span></summary>
+                <p>HTML sémantique, organisation des styles, responsive design et navigation au clavier.</p>
+              </details>
+            </div>
           </article>
         </div>
-        <p class="empty-state" id="work-empty" hidden>Aucune fiche dans ce domaine pour le moment.</p>
+        <p class="empty-state" id="work-empty" hidden>Aucun travail dans cette catégorie.</p>
       </div>
     </section>
 
     <section class="section lab-section" id="atelier" aria-labelledby="lab-title">
       <div class="page-width">
-        <div class="section-index"><span>04 / ATELIER</span><span>OUTIL PÉDAGOGIQUE LOCAL</span></div>
-        <div class="lab-intro">
-          <div class="section-heading">
-            <p class="eyebrow">Adressage IPv4</p>
-            <h2 id="lab-title">Un petit outil<br>pour <em>raisonner.</em></h2>
+        <div class="section-heading split-heading lab-heading">
+          <div>
+            <p class="eyebrow"><span>04</span> Atelier réseau</p>
+            <h2 id="lab-title">Calculateur<br><em>IPv4.</em></h2>
           </div>
-          <div class="lab-intro-copy">
-            <p>Entre une adresse IPv4 et un préfixe CIDR pour voir le réseau, le masque et la plage d’adresses calculés dans ton navigateur.</p>
-            <p class="privacy-note"><span aria-hidden="true">◎</span> Calcul local uniquement : aucune adresse n’est envoyée ou enregistrée.</p>
-          </div>
+          <p class="heading-copy">Un outil local pour visualiser rapidement un réseau, son masque et sa plage d’adresses utilisables.</p>
         </div>
+
         <div class="calculator">
           <form id="subnet-form" novalidate>
-            <div class="field field-address">
+            <div class="form-heading"><span>Nouvelle requête</span><small>Calcul local</small></div>
+            <div class="field">
               <label for="ipv4-address">Adresse IPv4</label>
               <input id="ipv4-address" name="address" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="192.168.10.25" value="192.168.10.25" aria-describedby="address-hint address-error">
-              <small id="address-hint">Exemple d’adresse privée de laboratoire</small>
+              <small id="address-hint">Exemple privé pour laboratoire</small>
               <small id="address-error" class="field-error" aria-live="polite"></small>
             </div>
-            <div class="field field-prefix">
+            <div class="field">
               <label for="cidr-prefix">Préfixe CIDR</label>
               <div class="prefix-control"><span>/</span><input id="cidr-prefix" name="prefix" type="number" min="0" max="32" step="1" value="24" inputmode="numeric" aria-describedby="prefix-hint prefix-error"></div>
               <small id="prefix-hint">Valeur comprise entre 0 et 32</small>
               <small id="prefix-error" class="field-error" aria-live="polite"></small>
             </div>
-            <button class="action action-dark calculate-button" type="submit">Calculer <span aria-hidden="true">↗</span></button>
+            <button class="button button-primary calculate-button" type="submit">Calculer le réseau <span aria-hidden="true">↗</span></button>
+            <p class="privacy-note"><span aria-hidden="true">◎</span> Aucune donnée n’est envoyée ni enregistrée.</p>
           </form>
+
           <div class="calculator-results" id="calculator-results" aria-live="polite" aria-atomic="true">
-            <div class="results-heading"><span>RÉSULTAT</span><span class="result-status"><i></i> CALCUL LOCAL</span></div>
+            <div class="results-heading"><span>Résultat</span><span><i></i> Calcul local</span></div>
             <div class="result-grid">
               <div class="result-item"><span>Adresse réseau</span><strong id="result-network">—</strong></div>
               <div class="result-item"><span>Masque</span><strong id="result-mask">—</strong></div>
-              <div class="result-item"><span>Adresse de diffusion</span><strong id="result-broadcast">—</strong></div>
+              <div class="result-item"><span>Diffusion</span><strong id="result-broadcast">—</strong></div>
               <div class="result-item"><span>Hôtes utilisables</span><strong id="result-hosts">—</strong></div>
               <div class="result-item"><span>Première adresse</span><strong id="result-first">—</strong></div>
               <div class="result-item"><span>Dernière adresse</span><strong id="result-last">—</strong></div>
@@ -346,37 +347,21 @@
             <p class="result-explanation" id="result-explanation">Les informations apparaîtront ici après le calcul.</p>
           </div>
         </div>
-        <p class="lab-disclaimer">Outil d’apprentissage pour des adresses de laboratoire. Vérifie toujours les choix d’adressage avec les consignes de ton réseau.</p>
-      </div>
-    </section>
-
-    <section class="section values-section" aria-labelledby="values-title">
-      <div class="page-width values-layout">
-        <div class="section-heading">
-          <p class="eyebrow">Une méthode, pas un effet de manche</p>
-          <h2 id="values-title">La confiance<br>se construit<br><em>avec des faits.</em></h2>
-        </div>
-        <div class="values-list">
-          <div><span>01</span><p>Je ne transforme pas un TP en expérience professionnelle.</p></div>
-          <div><span>02</span><p>Je n’affiche pas de compétences que je ne peux pas expliquer.</p></div>
-          <div><span>03</span><p>Je documente ce que j’apprends, y compris les limites.</p></div>
-          <div><span>04</span><p>Je garde les données et les systèmes d’autrui hors de mes expérimentations.</p></div>
-        </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div class="page-width contact-layout">
         <div>
-          <p class="eyebrow">05 / CONTACT</p>
-          <h2 id="contact-title">On parle<br><em>informatique ?</em></h2>
+          <p class="eyebrow"><span>05</span> Contact</p>
+          <h2 id="contact-title">Échangeons autour<br><em>de l’informatique.</em></h2>
         </div>
         <div class="contact-copy">
-          <p>Je suis ouvert aux échanges autour des réseaux, des systèmes, de la cybersécurité et de la formation CIEL.</p>
+          <p>Réseaux, systèmes, cybersécurité ou formation CIEL : je suis ouvert aux échanges et aux découvertes.</p>
           <a class="contact-link" href="https://github.com/rayanhelp433-svg" target="_blank" rel="noopener noreferrer">
-            Voir mon profil GitHub <span aria-hidden="true">↗</span>
+            <span class="github-icon" aria-hidden="true">GH</span>
+            <span><small>Retrouver mes projets</small>GitHub <b>↗</b></span>
           </a>
-          <p class="contact-small">Pas de formulaire qui ne marche pas, pas d’adresse inventée. Retrouve-moi sur GitHub.</p>
         </div>
       </div>
     </section>
@@ -384,10 +369,9 @@
 
   <footer class="footer">
     <div class="page-width footer-inner">
-      <a class="footer-mark" href="#top">RZ<span>—</span></a>
-      <p>Un carnet d’apprentissage en mouvement.</p>
-      <p class="footer-meta">HTML · CSS · JavaScript <span id="current-year">2026</span></p>
-      <a class="back-to-top" href="#top">Haut de page ↑</a>
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">RZ</span><span class="brand-name">Rayan Zizoua</span></a>
+      <p>Portfolio d’apprentissage · <span id="current-year">2026</span></p>
+      <a class="back-to-top" href="#top">Retour en haut <span>↑</span></a>
     </div>
   </footer>
 </body>
